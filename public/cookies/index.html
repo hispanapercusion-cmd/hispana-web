@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0F1013">
+<title>Cookies y medición · Hispana Percusión</title>
+<link rel="icon" type="image/png" href="/img/logo.png">
+<style>
+:root{--fondo:#0F1013;--tarjeta:#1A1B21;--tarjeta-2:#22232A;--borde:#2A2B32;--naranja:#E8522B;--naranja-osc:#C9431F;--texto:#F4F4F6;--suave:#A3A2AD;--gris:#7D7C88}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,"Hiragino Sans","Apple SD Gothic Neo","PingFang SC","Noto Sans CJK",sans-serif;background:var(--fondo);color:var(--texto);line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh;padding:40px 20px 56px}
+.wrap{max-width:640px;margin:0 auto}
+.logo{width:48px;margin-bottom:28px}
+.check{width:64px;height:64px;border-radius:50%;background:rgba(232,82,43,.14);border:1.5px solid var(--naranja);display:grid;place-items:center;font-size:1.9rem;color:var(--naranja);margin-bottom:22px}
+h1{font-size:clamp(1.9rem,6vw,2.6rem);font-weight:800;letter-spacing:-.025em;line-height:1.1;margin-bottom:10px}
+.lead{color:var(--suave);font-size:1.05rem;margin-bottom:32px}
+.paso{background:radial-gradient(70% 60% at 100% 100%,rgba(232,82,43,.10),transparent 70%),linear-gradient(180deg,#1A1B21,#141519);border:1px solid var(--borde);border-radius:24px;padding:24px;margin-bottom:16px}
+.num{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--naranja);border:1.5px solid var(--naranja);border-radius:8px;padding:.2em .55em;margin-bottom:10px}
+h2{font-size:1.2rem;font-weight:800;letter-spacing:-.015em;margin-bottom:6px}
+p{color:var(--suave)}
+.btn{display:inline-flex;align-items:center;justify-content:center;margin-top:16px;padding:.85em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;color:#fff;border:1px solid transparent}
+.btn-naranja{background:var(--naranja);box-shadow:0 8px 26px rgba(232,82,43,.32)}
+.btn-naranja:hover{background:var(--naranja-osc)}
+.btn-gris{background:var(--tarjeta-2);border-color:var(--borde)}
+.redes{display:flex;flex-wrap:wrap;gap:10px}
+.redes .btn{margin-top:14px}
+.pie{margin-top:28px;font-size:.88rem;color:var(--gris)}
+.pie a{color:var(--suave)}
+h2{margin-top:26px}ul{margin:8px 0 0 20px;color:var(--suave)}li{margin:4px 0}
+.btn{cursor:pointer;font-family:inherit}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a href="/"><img class="logo" src="/img/logo.png" alt="Hispana Percusión"></a>
+  <div id="es">
+  <h1>Cookies y medición</h1>
+  <p class="lead">Qué medimos en hispanapercusion.com y para qué.</p>
+  <h2>Para qué</h2>
+  <p>Para entender cómo se usa la página (qué se toca, hasta dónde se lee, qué no funciona), saber desde qué red o campaña llega la gente y si nuestras publicidades ayudan a vender. No vendemos tus datos ni los usamos para otra cosa.</p>
+  <h2>Qué usamos</h2>
+  <ul>
+    <li><b>Microsoft Clarity</b>: mapas de calor y grabaciones anónimas de la navegación (no guarda lo que escribes en formularios).</li>
+    <li><b>Google Analytics</b>: visitas, país aproximado, páginas vistas y botones tocados.</li>
+    <li><b>Píxel de Meta</b>: avisa a Meta (Instagram y Facebook) cuando alguien llega desde una publicidad, toca «Comprar» o compra, para medir las campañas.</li>
+    <li><b>Cloudflare Web Analytics</b>: recuento de visitas sin cookies.</li>
+    <li><b>Origen de la visita</b>: guardamos en tu navegador, durante 30 días, de dónde llegaste (por ejemplo, «Instagram») y un número al azar, y se los pasamos a Polar, nuestra tienda, cuando vas a comprar. Así sabemos qué campaña trajo cada venta.</li>
+  </ul>
+  <h2>Tu elección</h2>
+  <p>Puedes aceptar o rechazar en el aviso de la página. Si estás en Europa no medimos nada hasta que aceptes. Puedes cambiar tu elección cuando quieras:</p>
+  <button class="btn btn-naranja" type="button" onclick="hpCookies()">Cambiar mi elección</button>
+  <p class="pie">Responsable: Hispana Percusión (Jordan Migues), Buenos Aires, Argentina. Consultas o pedidos de borrado: <a href="mailto:info@hispanapercusion.com">info@hispanapercusion.com</a></p>
+  </div>
+  <div id="en" hidden>
+  <h1>Cookies and measurement</h1>
+  <p class="lead">What we measure on hispanapercusion.com and why.</p>
+  <h2>Why</h2>
+  <p>To understand how the site is used (what gets tapped, how far people read, what doesn't work), which network or campaign people come from, and whether our ads help sell. We don't sell your data or use it for anything else.</p>
+  <h2>What we use</h2>
+  <ul>
+    <li><b>Microsoft Clarity</b>: heatmaps and anonymous session recordings (it doesn't store what you type in forms).</li>
+    <li><b>Google Analytics</b>: visits, approximate country, pages viewed and buttons tapped.</li>
+    <li><b>Meta Pixel</b>: tells Meta (Instagram and Facebook) when someone arrives from an ad, taps "Buy" or buys, to measure campaigns.</li>
+    <li><b>Cloudflare Web Analytics</b>: cookie-free visit counts.</li>
+    <li><b>Visit source</b>: for 30 days your browser keeps where you came from (e.g. "Instagram") and a random number, which we pass to Polar, our store, when you go to buy. That's how we know which campaign brought each sale.</li>
+  </ul>
+  <h2>Your choice</h2>
+  <p>You can accept or decline in the site's notice. If you're in Europe we measure nothing until you accept. You can change your choice at any time:</p>
+  <button class="btn btn-naranja" type="button" onclick="hpCookies()">Change my choice</button>
+  <p class="pie">Controller: Hispana Percusión (Jordan Migues), Buenos Aires, Argentina. Questions or deletion requests: <a href="mailto:info@hispanapercusion.com">info@hispanapercusion.com</a></p>
+  </div>
+</main>
+<script>
+(function(){var l=(new URLSearchParams(location.search).get('lang')||navigator.language||'es').slice(0,2).toLowerCase();
+if(l!=='es'){document.documentElement.lang='en';document.getElementById('es').hidden=true;document.getElementById('en').hidden=false;document.title='Cookies and measurement · Hispana Percusión';}})();
+</script>
+<script src="/js/medir.js" defer></script>
+</body>
+</html>
