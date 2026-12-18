@@ -14,8 +14,8 @@
   // ── IDs (públicos, no son claves secretas) ────────────────────────────────
   var CFG = {
     CLARITY_ID: 'zurtbbb89q',   // Microsoft Clarity → Settings → Overview → Project ID
-    GA4_ID: '',       // Google Analytics → Admin → Data streams → G-XXXXXXX
-    META_PIXEL_ID: '' // Meta → Administrador de eventos → ID del conjunto de datos
+    GA4_ID: 'G-6Q5YLQFGLY',       // Google Analytics → Admin → Data streams → G-XXXXXXX
+    META_PIXEL_ID: '4526755920871004' // Meta → Administrador de eventos → ID del conjunto de datos
   };
 
   var LS = {
