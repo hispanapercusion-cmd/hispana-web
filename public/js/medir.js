@@ -13,7 +13,7 @@
 
   // ── IDs (públicos, no son claves secretas) ────────────────────────────────
   var CFG = {
-    CLARITY_ID: '',   // Microsoft Clarity → Settings → Overview → Project ID
+    CLARITY_ID: 'zurtbbb89q',   // Microsoft Clarity → Settings → Overview → Project ID
     GA4_ID: '',       // Google Analytics → Admin → Data streams → G-XXXXXXX
     META_PIXEL_ID: '' // Meta → Administrador de eventos → ID del conjunto de datos
   };
