@@ -974,7 +974,9 @@ document.documentElement.classList.add('js');
     var ahora=Date.now(),ini=Date.UTC(2026,11,1,3),fin=Date.UTC(2027,0,1,3);
     var el=document.getElementById('promo-dic'),sub=document.getElementById('promo-sub');
     var pm=document.getElementById('promo-metodo'),pp=document.getElementById('pro-precio');
-    if(ahora>=fin){if(el)el.hidden=true;if(pm)pm.hidden=true;if(pp)pp.textContent='24,99 USD';var pl=document.getElementById('plan-precio');if(pl)pl.innerHTML='24,99 <small>USD</small>';var pn=document.getElementById('plan-nota');if(pn)pn.textContent='Pago único';return}
+    if(ahora>=fin){if(pm)pm.hidden=true;if(pp)pp.textContent='19,99 USD';var pl=document.getElementById('plan-precio');if(pl)pl.innerHTML='19,99 <small>USD</small>';var pn=document.getElementById('plan-nota');if(pn)pn.textContent='Pago único';
+      /* Enero 2027: el aviso de arriba invita al Reto 21 días con la app gratis (hasta el 31/1, hora de Argentina) */
+      if(el){if(ahora<Date.UTC(2027,1,1,3)){el.querySelector('.promo-num').textContent='21';el.querySelector('.promo-txt b').textContent='Reto 21 días de compás';sub.textContent='Empieza gratis con HispanApp'}else el.hidden=true}return}
     if(ahora<ini){if(sub)sub.textContent='Desde el 1 de diciembre';return}
     var cp=document.getElementById('combo-precio');if(cp)cp.innerHTML='<b class="naranja">69,99 USD</b> <s>109,90</s> · 40% de Navidad';
     document.querySelectorAll('a[href*="buy.polar.sh/"]').forEach(function(a){

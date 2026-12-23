@@ -937,7 +937,9 @@ document.documentElement.classList.add('js');
     var ahora=Date.now(),ini=Date.UTC(2026,11,1,3),fin=Date.UTC(2027,0,1,3);
     var el=document.getElementById('promo-dic'),sub=document.getElementById('promo-sub');
     var pm=document.getElementById('promo-metodo'),pp=document.getElementById('pro-precio');
-    if(ahora>=fin){if(el)el.hidden=true;if(pm)pm.hidden=true;if(pp)pp.textContent='$24.99';var pl=document.getElementById('plan-precio');if(pl)pl.innerHTML='$24.99 <small>USD</small>';var pn=document.getElementById('plan-nota');if(pn)pn.textContent='One-time payment';return}
+    if(ahora>=fin){if(pm)pm.hidden=true;if(pp)pp.textContent='$19.99';var pl=document.getElementById('plan-precio');if(pl)pl.innerHTML='$19.99 <small>USD</small>';var pn=document.getElementById('plan-nota');if(pn)pn.textContent='One-time payment';
+      /* January 2027: the top banner invites to the 21-day challenge with the free app (until Jan 31, Argentina time) */
+      if(el){if(ahora<Date.UTC(2027,1,1,3)){el.querySelector('.promo-num').textContent='21';el.querySelector('.promo-txt b').textContent='21-day compás challenge';sub.textContent='Start free with HispanApp'}else el.hidden=true}return}
     if(ahora<ini){if(sub)sub.textContent='From December 1';return}
     var cp=document.getElementById('combo-precio');if(cp)cp.innerHTML='<b class="naranja">$69.99</b> <s>$109.90</s> · 40% Christmas sale';
     document.querySelectorAll('a[href*="buy.polar.sh/"]').forEach(function(a){
