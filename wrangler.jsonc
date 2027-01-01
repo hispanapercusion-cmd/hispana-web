@@ -5,5 +5,8 @@
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
-  }
+  },
+  "preview_urls": true,
+  // Obligatorio para «wrangler preview» (lo que Cloudflare ejecuta en las ramas de los PR), aunque esté vacío
+  "previews": {}
 }
