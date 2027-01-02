@@ -232,7 +232,7 @@ footer a{color:var(--suave)}
       <h1>Todo o flamenco em <span class="naranja">8 ritmos</span></h1>
       <p class="lead">Pare de aprender palo por palo. Com <b style="color:#fff">Los Ritmos del Flamenco</b> você entende o compasso desde a raiz e acompanha com cajón e palmas qualquer palo que tenha ritmo.</p>
       <div class="precio-mini">
-        <span class="ahora">74,90</span><span class="moneda">USD</span><span class="antes">99,90</span>
+        <span class="ahora">74,99</span><span class="moneda">USD</span><span class="antes">99,90</span>
       </div>
       <a href="#comprar" class="btn">Quero o método completo</a>
       <div class="seguro"><span>Garantia de 10 dias</span><span>Acesso imediato</span><span>Pagamento seguro</span></div>
@@ -373,8 +373,8 @@ footer a{color:var(--suave)}
     <div class="panel">
       <span class="chip">Preço especial</span>
       <h2 style="margin-top:14px">Los Ritmos del Flamenco<br><span class="naranja">Método completo</span></h2>
-      <div class="precio"><span class="antes">99,90</span><span class="ahora">74,90</span></div>
-      <p class="ahorro">USD · pagamento único · você economiza 25 USD</p>
+      <div class="precio"><span class="antes">99,90</span><span class="ahora">74,99</span></div>
+      <p class="ahorro">USD · pagamento único · você economiza 24,91 USD</p>
       <ul>
         <li>eBook I: compasso de 12 tempos</li>
         <li>eBook II: ritmos em 3/4</li>
@@ -418,7 +418,7 @@ footer a{color:var(--suave)}
   <div class="wrap angosto aparece">
     <h2>Comece hoje pelo <span class="naranja">compasso</span></h2>
     <p class="lead">Os 8 ritmos que sustentam todo o flamenco, explicados passo a passo, com partituras e vídeos.</p>
-    <a href="#comprar" class="btn">Quero o método por 74,90 USD</a>
+    <a href="#comprar" class="btn">Quero o método por 74,99 USD</a>
     <div class="seguro" style="justify-content:center"><span>Garantia de 10 dias</span><span>Acesso imediato</span></div>
   </div>
 </section>
@@ -432,7 +432,7 @@ footer a{color:var(--suave)}
 
 <!-- Botón fijo de compra en el celular -->
 <div class="barra" id="barra" aria-hidden="true">
-  <div class="p"><b>74,90</b><s>99,90</s><small>USD · garantia de 10 dias</small></div>
+  <div class="p"><b>74,99</b><s>99,90</s><small>USD · garantia de 10 dias</small></div>
   <a href="#comprar" class="btn" tabindex="-1">Quero o método</a>
 </div>
 
@@ -459,7 +459,7 @@ document.documentElement.classList.add('js');
   }
   window.addEventListener('scroll',alBajar,{passive:true});alBajar();
 })();
-/* Promo de enero (hora de Argentina): los botones de compra pasan a los links «Enero 25%» de Polar;
+/* Promo de enero (hora de Argentina): los botones de compra pasan a los links de enero de Polar;
    al terminar, la página vuelve sola al precio normal */
 (function(){
     var PROMO={
@@ -478,7 +478,7 @@ document.documentElement.classList.add('js');
     document.querySelectorAll('.antes,.sello,#comprar .chip,#barra s').forEach(function(e){e.style.display='none'});
     document.querySelectorAll('.ahora,#barra .p b').forEach(function(e){e.textContent='99,90'});
     document.querySelector('.ahorro').textContent='USD · pagamento único';
-    document.querySelectorAll('a.btn[href="#comprar"]').forEach(function(a){if(a.textContent.indexOf('74,90')>=0)a.textContent='Quero o método completo'});
+    document.querySelectorAll('a.btn[href="#comprar"]').forEach(function(a){if(a.textContent.indexOf('74,99')>=0)a.textContent='Quero o método completo'});
     return}
   document.querySelectorAll('a[href*="buy.polar.sh/"]').forEach(function(a){
     var id=a.getAttribute('href').split('/').pop();if(PROMO[id])a.href='https://buy.polar.sh/'+PROMO[id]});
