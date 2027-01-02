@@ -232,7 +232,7 @@ footer a{color:var(--suave)}
       <h1>Todo el flamenco en <span class="naranja">8 ritmos</span></h1>
       <p class="lead">Deja de aprender palo por palo. Con <b style="color:#fff">Los Ritmos del Flamenco</b> entiendes el compás desde la raíz y acompañas con cajón y palmas cualquier palo que lleve ritmo.</p>
       <div class="precio-mini">
-        <span class="ahora">59,99</span><span class="moneda">USD</span><span class="antes">99,90</span>
+        <span class="ahora">74,99</span><span class="moneda">USD</span><span class="antes">99,90</span>
       </div>
       <a href="#comprar" class="btn">Quiero el método completo</a>
       <div class="seguro"><span>Garantía de 10 días</span><span>Acceso inmediato</span><span>Pago seguro</span></div>
@@ -241,7 +241,7 @@ footer a{color:var(--suave)}
       </div>
     </div>
     <div class="tapa-hero">
-      <span class="sello">−40%</span>
+      <span class="sello">−25%</span>
       <img src="../img/tapa-metodo.webp" alt="Tapa de Los Ritmos del Flamenco, método completo" fetchpriority="high">
     </div>
   </div>
@@ -373,8 +373,8 @@ footer a{color:var(--suave)}
     <div class="panel">
       <span class="chip">Precio especial</span>
       <h2 style="margin-top:14px">Los Ritmos del Flamenco<br><span class="naranja">Método completo</span></h2>
-      <div class="precio"><span class="antes">99,90</span><span class="ahora">59,99</span></div>
-      <p class="ahorro">USD · pago único · ahorras 40 USD</p>
+      <div class="precio"><span class="antes">99,90</span><span class="ahora">74,99</span></div>
+      <p class="ahorro">USD · pago único · ahorras 24,91 USD</p>
       <ul>
         <li>eBook I: compás de 12 tiempos</li>
         <li>eBook II: ritmos en 3/4</li>
@@ -418,7 +418,7 @@ footer a{color:var(--suave)}
   <div class="wrap angosto aparece">
     <h2>Empieza hoy con el <span class="naranja">compás</span></h2>
     <p class="lead">Los 8 ritmos que sostienen todo el flamenco, explicados paso a paso, con partituras y videos.</p>
-    <a href="#comprar" class="btn">Quiero el método por 59,99 USD</a>
+    <a href="#comprar" class="btn">Quiero el método por 74,99 USD</a>
     <div class="seguro" style="justify-content:center"><span>Garantía de 10 días</span><span>Acceso inmediato</span></div>
   </div>
 </section>
@@ -432,7 +432,7 @@ footer a{color:var(--suave)}
 
 <!-- Botón fijo de compra en el celular -->
 <div class="barra" id="barra" aria-hidden="true">
-  <div class="p"><b>59,99</b><s>99,90</s><small>USD · garantía de 10 días</small></div>
+  <div class="p"><b>74,99</b><s>99,90</s><small>USD · garantía de 10 días</small></div>
   <a href="#comprar" class="btn" tabindex="-1">Quiero el método</a>
 </div>
 
@@ -459,9 +459,10 @@ document.documentElement.classList.add('js');
   }
   window.addEventListener('scroll',alBajar,{passive:true});alBajar();
 })();
-/* Diciembre (hora de Argentina): los botones de compra pasan a los links «Navidad 40%» de Polar */
+/* Promo de enero (hora de Argentina): los botones de compra pasan a los links de enero de Polar;
+   al terminar, la página vuelve sola al precio normal */
 (function(){
-    var NAVIDAD={
+    var PROMO={
       'polar_cl_3r6SACAjkFbKaOOz2VOxPNQr4Dsc5hQMWeoKF3JEOkd':'polar_cl_nEgfGW7LpHGEGtPiyr8k4L2mYxX6aISX9UjNL1xolkR',
       'polar_cl_07edvA7aQWmvePFyX5snNynGdxrVyfQclEplo3QB2Cp':'polar_cl_LrOqcKdCa5DzVQybrZphHIBU73vZqgVm71PW24117lE',
       'polar_cl_lQaF5zQalYUW89kdwtzgyIG9P52RZcwUcc6Te2bisvP':'polar_cl_j3jGx3eVBWWMiOQnpJB7582KzNs2y0I3eto4E1849u8',
@@ -473,9 +474,14 @@ document.documentElement.classList.add('js');
       'polar_cl_RvBmjDybFo6TOCsqTzdbF4DqaZmPyS1KVXO9e3yFxn8':'polar_cl_l1Ssi8eR9Jv5HlvszWBlXT3YMfuFwXwnfqO2t0ebHuR',
       'polar_cl_SeT3bB9luG9ucG3WLTDGdEnVuYT6b2vspLqdM2DkyOr':'polar_cl_PVn9OezIJUAbFq4j693faBMJH6qLnmZ9v07tb1GwlXj',
       'polar_cl_AJTHwmIVYvKuP7rtexFKKWu8OQtHzaG5q444844ZdF0':'polar_cl_Aci661b1dWvHzMKI7gg8CLoyAkocCzaOlErbp2kBqxa'};
-  var ahora=Date.now();if(ahora<Date.UTC(2026,11,1,3)||ahora>=Date.UTC(2027,0,1,3))return;
+  if(Date.now()>=Date.UTC(2027,1,1,3)){
+    document.querySelectorAll('.antes,.sello,#comprar .chip,#barra s').forEach(function(e){e.style.display='none'});
+    document.querySelectorAll('.ahora,#barra .p b').forEach(function(e){e.textContent='99,90'});
+    document.querySelector('.ahorro').textContent='USD · pago único';
+    document.querySelectorAll('a.btn[href="#comprar"]').forEach(function(a){if(a.textContent.indexOf('74,99')>=0)a.textContent='Quiero el método completo'});
+    return}
   document.querySelectorAll('a[href*="buy.polar.sh/"]').forEach(function(a){
-    var id=a.getAttribute('href').split('/').pop();if(NAVIDAD[id])a.href='https://buy.polar.sh/'+NAVIDAD[id]});
+    var id=a.getAttribute('href').split('/').pop();if(PROMO[id])a.href='https://buy.polar.sh/'+PROMO[id]});
 })();
 </script>
 <script src="/js/medir.js" defer></script>

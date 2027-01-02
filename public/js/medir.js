@@ -177,8 +177,8 @@
     var hechas = LS.get('hp_compras') || [];
     if (cid && hechas.indexOf(cid) < 0) {
       hechas.push(cid); LS.set('hp_compras', hechas.slice(-20));
-      // Precio del método: 59,99 USD en la promo de Navidad (diciembre), 99,90 USD el resto.
-      var d = new Date(), valor = d.getMonth() === 11 ? 59.99 : 99.9;
+      // Precio del método: 74,99 USD en la promo de enero 2027, 99,90 USD el resto.
+      var valor = Date.now() < Date.UTC(2027, 1, 1, 3) ? 74.99 : 99.9;
       evento(function () {
         if (window.gtag) window.gtag('event', 'purchase', { transaction_id: cid, value: valor, currency: 'USD', items: [{ item_name: 'Metodo Los Ritmos del Flamenco', item_variant: q.get('lang') || 'es' }] });
         if (window.fbq) window.fbq('track', 'Purchase', { value: valor, currency: 'USD', content_name: 'metodo' }, { eventID: cid });
